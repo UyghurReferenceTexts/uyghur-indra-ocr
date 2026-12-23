@@ -1,0 +1,43 @@
+{
+  "title": "uyghur-indra-ocr: an OCR model for printed Uyghur",
+  "description": "<p>OCR model for printed Uyghur (ئۇيغۇر script), fine-tuned from Datalab's <a href=\"https://huggingface.co/datalab-to/indra-ocr\">Indra OCR</a> on hand-checked pages of the 2011 Uyghur explanatory dictionary. It runs offline on an ordinary CPU.</p><p>The release holds the model, scripts for reading whole books and for repairing cut lines, the training scripts, and the test results. Page images and line labels are not included.</p><p><strong>Licences:</strong> the model files are under Datalab's modified AI Pubs OpenRAIL-M licence (<code>models/run5_lm/MODEL_LICENSE</code>), which has use restrictions. The scripts are under Apache License 2.0 (<code>LICENSE</code>).</p><p>This is an independent project. It is not made or endorsed by Datalab.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-at",
+  "creators": [
+    {
+      "name": "East Turkistan, UyghurReferenceTexts",
+      "orcid": "0009-0004-4633-0408"
+    },
+    {
+      "name": "UyghurReferenceTexts"
+    }
+  ],
+  "keywords": [
+    "uyghur",
+    "optical character recognition",
+    "ocr",
+    "arabic script",
+    "low-resource languages",
+    "language preservation",
+    "Uyghur Ereb Yeziqi"
+  ],
+  "language": "uig",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/UyghurReferenceTexts/uyghur-indra-ocr",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/datalab-to/indra",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.22747775",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
