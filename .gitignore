@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+runs/
+*.pt
+*_indra.txt
+*_indra_pages/

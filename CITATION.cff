@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "uyghur-indra-ocr: an OCR model for printed Uyghur"
+message: "If you use this model or these scripts, please cite this repository and Datalab's Indra OCR."
+type: software
+# Zenodo's CFF parser rejects a person with only `alias:` and fails silently,
+# so the same author entry as in uyghur-headword-lists is used here.
+authors:
+  - given-names: UyghurReferenceTexts
+    family-names: East Turkistan
+    orcid: "https://orcid.org/0009-0004-4633-0408"
+  - name: UyghurReferenceTexts
+    website: "https://github.com/UyghurReferenceTexts"
+repository-code: "https://github.com/UyghurReferenceTexts/uyghur-indra-ocr"
+abstract: >-
+  OCR model for printed Uyghur (Arabic script), fine-tuned from Datalab's Indra
+  OCR on hand-checked pages of the 2011 Uyghur explanatory dictionary, with
+  scripts for reading whole books and for training on other books. The model
+  files are under Datalab's modified OpenRAIL-M licence and the scripts are
+  under Apache 2.0.
+keywords:
+  - Uyghur
+  - optical character recognition
+  - Arabic script
+  - low-resource languages
+  - language preservation
+references:
+  - type: software
+    title: "Indra OCR"
+    authors:
+      - name: "Datalab"
+    url: "https://github.com/datalab-to/indra"
+  - type: book
+    title: "ھازىرقى زامان ئۇيغۇر تىلىنىڭ ئىزاھلىق لۇغىتى (قىسقارتىلمىسى)"
+    authors:
+      - name: "Sh.U.A.R. Milletler Til-Yéziq Xizmiti Komitéti"
+    publisher:
+      name: "Shinjang Xelq Neshriyati"
+    year: 2011
+    isbn: "978-7-228-13933-0"
+  - type: book
+    title: "ھازىرقى زامان ئۇيغۇر ئەدەبىي تىلىنىڭ ئىملا لۇغىتى"
+    authors:
+      - name: "Mirsultan Osmanof et al."
+    publisher:
+      name: "Shinjang Xelq Neshriyati"
+    year: 2009
+    isbn: "978-7-228-12817-4"
