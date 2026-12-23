@@ -71,7 +71,7 @@ indra-ocr page.png --model-dir models/run5_lm --format text --no-math
 - **Circled numbers.** The model writes ① ② ③ as ١ ٢ ٣, because the original model has no circled numbers. `indra_book.py` turns them back into ① ② ③. The normal `indra-ocr` command does not.
 - **Spelling.** The small language model was built from post-2009 spelling only. On older books it can lean towards the newer spelling.
 - **Text as printed.** The model was trained to copy the page, including print errors.
-- **Weak spots.** Latin, Chinese and formulas inside Uyghur lines, spaces around hyphens, and the length of dashes.
+- **Weak spots.** Lines that mix Uyghur with Latin, Chinese or formulas, pinyin tone marks, phonetic spelling in brackets, spaces around hyphens, and the length of dashes.
 - **Page images** and line labels used for training are not included, because the books are under copyright.
 
 ## Licence

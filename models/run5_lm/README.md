@@ -12,6 +12,6 @@ The files are under Datalab's modified OpenRAIL-M licence: see `MODEL_LICENSE`.
 | `meta.json` | **Changed.** Settings for `lm_rtl.npz` were added under `lm_params`. |
 | `log.tsv` | **New.** Test scores after each training epoch, for the line reader alone. |
 
-All other model files are the original ones, unchanged. To make the folder complete, they are included here.
+All other model files are the original ones, unchanged. To make the folder complete, they are included here. One of them, `rec_cjk.onnx`, is Indra's own reader for Chinese lines.
 
 Some training lines appear twice, once from the page as scanned and once from the straightened page.
