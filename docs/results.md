@@ -16,7 +16,9 @@ run5 was trained on other pages of this same book, so these numbers show what tr
 
 The language model text included the text of these 8 pages. In an earlier test (run4), leaving the test pages out of it made no difference.
 
-## A history book from 2015, 17 pages
+## A history book, 17 pages
+
+The book is دۇنيا ئومۇمىي تارىخى (بۈگۈنكى زامان قىسمى), listed under [Sources](../README.md#sources).
 
 2,906 words of body text, without tables or footnotes. No page of this book was used for training.
 

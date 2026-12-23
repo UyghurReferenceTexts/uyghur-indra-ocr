@@ -28,7 +28,7 @@ Letters only: spaces, punctuation and sense numbers are not counted. None of the
 | 2011 Uyghur explanatory dictionary, 8 pages: letters wrong | 0.83% | **0.04%** |
 | Same pages: headwords wrong | 28 of 107 | **0 of 107** |
 | Same pages: sense numbers, * and ← wrong | 75 of 109 | **3 of 109** |
-| A history book from 2015, 17 pages: words wrong | 2.6% | **0.3%** (0.03% with the cut-line fix) |
+| A history book, 17 pages: words wrong | 2.6% | **0.3%** (0.03% with the cut-line fix) |
 
 The dictionary score is for the book the model was trained on. The history book shows what to expect on another cleanly printed book. Other fonts and poor scans have not been measured.
 
@@ -85,6 +85,7 @@ Listing here is bibliographic acknowledgment only. It implies no endorsement of 
 
 1. **ھازىرقى زامان ئۇيغۇر تىلىنىڭ ئىزاھلىق لۇغىتى (قىسقارتىلمىسى)** — Sh.U.A.R. Milletler Til-Yéziq Xizmiti Komitéti. Shinjang Xelq Neshriyati, Ürümchi, 2011. ISBN 978-7-228-13933-0. *Training and test pages. Our own digitized text of it was also used for the language model.*
 2. **ھازىرقى زامان ئۇيغۇر ئەدەبىي تىلىنىڭ ئىملا لۇغىتى** — Mirsultan Osmanof et al. Shinjang Xelq Neshriyati, Ürümchi, 2009. ISBN 978-7-228-12817-4. *Our own digitized text of it was used for the language model.*
+3. **دۇنيا ئومۇمىي تارىخى (بۈگۈنكى زامان قىسمى) (1–2)** — compiled by Shu Tianxin and Liang Jiming, translated by Xaliq Awut, Jume Niyaz and Roshengül Tursun. Shinjang Xelq Neshriyati, Ürümchi, 2011. ISBN 978-7-228-14234-7. *17 test pages, not used for training.*
 
 ## Related work on Uyghur OCR
 

@@ -45,3 +45,16 @@ references:
       name: "Shinjang Xelq Neshriyati"
     year: 2009
     isbn: "978-7-228-12817-4"
+  - type: book
+    title: "دۇنيا ئومۇمىي تارىخى (بۈگۈنكى زامان قىسمى) (1–2)"
+    authors:
+      - name: "Shu Tianxin"
+      - name: "Liang Jiming"
+    translators:
+      - name: "Xaliq Awut"
+      - name: "Jume Niyaz"
+      - name: "Roshengül Tursun"
+    publisher:
+      name: "Shinjang Xelq Neshriyati"
+    year: 2011
+    isbn: "978-7-228-14234-7"
