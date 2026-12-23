@@ -1,5 +1,7 @@
 cff-version: 1.2.0
 title: "uyghur-indra-ocr: an OCR model for printed Uyghur"
+version: 1.0.0
+date-released: 2026-12-23
 message: "If you use this model or these scripts, please cite this repository and Datalab's Indra OCR."
 type: software
 # Zenodo's CFF parser rejects a person with only `alias:` and fails silently,
