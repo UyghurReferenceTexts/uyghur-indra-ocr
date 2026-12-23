@@ -2,12 +2,12 @@
 
 OCR model for printed Uyghur (ئۇيغۇر script), fine-tuned from Datalab's [Indra OCR](https://github.com/datalab-to/indra) on hand-checked dictionary pages. Runs offline on an ordinary CPU.
 
+[![DOI](https://zenodo.org/badge/1508086993.svg)](https://doi.org/10.5281/zenodo.25554930)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--4633--0408-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-4633-0408)
 [![Model licence: OpenRAIL-M (modified)](https://img.shields.io/badge/Model%20licence-OpenRAIL--M%20%28modified%29-blue.svg)](models/run5_lm/MODEL_LICENSE)
 [![Code licence: Apache 2.0](https://img.shields.io/badge/Code%20licence-Apache%202.0-lightgrey.svg)](LICENSE)
 
-<!-- Switch these on when the repo is public. The DOI badge needs the numbers that Zenodo gives with the first release.
-[![DOI](https://zenodo.org/badge/REPO_ID.svg)](https://doi.org/10.5281/zenodo.CONCEPT_DOI)
+<!-- Switch this on when the repo is in Software Heritage.
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/UyghurReferenceTexts/uyghur-indra-ocr/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/UyghurReferenceTexts/uyghur-indra-ocr)
 -->
 
@@ -112,7 +112,7 @@ What we noticed while reading the same dictionary pages with different tools is 
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+See [CITATION.cff](CITATION.cff), or cite the DOI: [10.5281/zenodo.25554930](https://doi.org/10.5281/zenodo.25554930). It always leads to the newest version.
 
 ## Credits
 
