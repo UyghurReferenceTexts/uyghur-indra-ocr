@@ -45,6 +45,14 @@ python tools/indra_book.py path/to/page_images --model-dir models/run5_lm
 
 This reads every page image in the folder and writes `page_images_indra.txt` next to it: one text line per printed line, with `===== 0001.png =====` before each page. If it stops, run the same command again and it continues.
 
+For word lists and glossaries that put Uyghur beside Chinese or English, add `--mixed`:
+
+```
+python tools/indra_book.py path/to/page_images --model-dir models/run5_lm --mixed
+```
+
+Lines are then cut where the script changes, so that each piece goes to the right reader. The pieces of one printed row are written on one line with a tab between them, so the text opens as columns in a spreadsheet.
+
 If the scan is curved near the spine, straighten the pages first:
 
 ```
@@ -62,7 +70,7 @@ indra-ocr page.png --model-dir models/run5_lm --format text --no-math
 | Folder | Contents |
 |---|---|
 | `models/run5_lm` | The model. [Its README](models/run5_lm/README.md) says which files differ from the original. |
-| `tools` | `indra_book.py` reads a whole book. `indra_cutfix.py` repairs lines that Indra cuts in two when they are stretched wide. `straighten.py` straightens curved pages. |
+| `tools` | `indra_book.py` reads a whole book. `indra_cutfix.py` repairs lines that Indra cuts in two when they are stretched wide. `indra_mixed.py` cuts lines where Uyghur meets Chinese or English. `straighten.py` straightens curved pages. |
 | `training` | Scripts to fine-tune the line reader on your own pages. See [training/README.md](training/README.md). |
 | `docs` | Test results and how they were measured. |
 
@@ -71,7 +79,7 @@ indra-ocr page.png --model-dir models/run5_lm --format text --no-math
 - **Circled numbers.** The model writes ① ② ③ as ١ ٢ ٣, because the original model has no circled numbers. `indra_book.py` turns them back into ① ② ③. The normal `indra-ocr` command does not.
 - **Spelling.** The small language model was built from post-2009 spelling only. On older books it can lean towards the newer spelling.
 - **Text as printed.** The model was trained to copy the page, including print errors.
-- **Weak spots.** Lines that mix Uyghur with Latin, Chinese or formulas, pinyin tone marks, phonetic spelling in brackets, spaces around hyphens, and the length of dashes.
+- **Weak spots.** Latin words and formulas inside Uyghur sentences, pinyin tone marks, phonetic spelling in brackets, Chinese without `--mixed`, spaces around hyphens, and the length of dashes.
 - **Page images** and line labels used for training are not included, because the books are under copyright.
 
 ## Licence

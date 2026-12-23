@@ -44,3 +44,12 @@ This was one test on one book, with `uyghur-ocr` as it was in December 2026.
 - The 8 dictionary test pages: no line changed.
 - 50 dictionary pages with small stray boxes added on purpose between the lines: no line was changed or lost.
 - Two-column pages were tested only on pages made by putting history pages side by side. With a gap of about half a line height, one line was joined across the columns.
+
+## Mixed lines (`tools/indra_mixed.py`)
+
+Tried on 12 pages from three books: a Chinese-Uyghur-English word list with pinyin, a school dictionary glossary and an English-Uyghur dictionary. The model was not trained on any of them.
+
+- On two pages of the word list, checked by eye against the page, 36 of 37 Chinese terms were right.
+- English words were mostly right. Pinyin letters were mostly right, but tone marks were often wrong.
+- Phonetic spelling in brackets, such as [ə'meiz], and some circled numbers in the English-Uyghur dictionary were often wrong.
+- Uyghur-only pages (the 8 dictionary pages, 22 history book pages and 10 pages of the school dictionary): no line changed.

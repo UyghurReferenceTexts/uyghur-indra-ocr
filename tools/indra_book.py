@@ -7,16 +7,21 @@ Reads every page image in the folder and writes, next to the folder,
     history_indra_pages    one small file per page (text, and where each line is on the page)
 If it is stopped, run the same command again: pages already read are not read twice.
 To read everything again (another model, new images), delete the history_indra_pages folder first.
-Keep indra_cutfix.py in the same folder as this file.
+With --mixed, for word lists that put Uyghur beside Chinese or English, lines are cut where the script
+changes. The pieces of one printed row are then written on one line, left to right, with a tab between them,
+in history_indra_mixed.txt.
+Keep indra_cutfix.py and indra_mixed.py in the same folder as this file.
 The model writes circled numbers as Arabic-Indic digits; the text file gets them as ① ② ③ (--digits keeps them as digits).
 """
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
 import indra_cutfix  # noqa: F401  (switches the cut-line fix on)
+import indra_mixed
 
 EXT = {".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp", ".webp"}
 
@@ -39,13 +44,16 @@ def circled(text):
     return re.sub("[\u0660-\u0669]+", one, text)
 
 
-def page_lines(f):
+def page_lines(f, mixed=False):
     out = []
     for row in f.read_text(encoding="utf-8").splitlines():
         if row.strip():
             page = json.loads(row)
             if page.get("source") == "error":
                 raise ValueError(page.get("note") or "error")
+            if mixed:
+                out += ["\t".join(r) for r in indra_mixed.rows(page["lines"])]
+                continue
             out += [ln["text"].strip() for ln in page["lines"] if ln["text"].strip()]
     return out
 
@@ -57,7 +65,11 @@ def main():
     ap.add_argument("--out", type=Path, help="text file to write (default: <folder>_indra.txt)")
     ap.add_argument("--cores", type=int, default=0, help="processor cores to use (default: all)")
     ap.add_argument("--digits", action="store_true", help="keep circled numbers as Arabic-Indic digits")
+    ap.add_argument("--mixed", action="store_true", help="for word lists with Uyghur beside Chinese or English")
     a = ap.parse_args()
+    os.environ["INDRA_MIXED"] = "1" if a.mixed else "0"
+    if a.mixed and not (Path(a.model_dir) / "rec_cjk.onnx").exists():
+        print("Note: rec_cjk.onnx is not in the model folder, so Chinese will not be read.")
     folder = a.folder.resolve()
     images = sorted((p for p in folder.iterdir() if p.suffix.lower() in EXT), key=natural)
     if not images:
@@ -66,7 +78,7 @@ def main():
     twice = sorted({s for s in stems if stems.count(s) > 1})
     if twice:
         sys.exit("Two images have the same name with different endings: %s" % ", ".join(twice[:5]))
-    out = a.out or folder.with_name(folder.name + "_indra.txt")
+    out = a.out or folder.with_name(folder.name + ("_indra_mixed.txt" if a.mixed else "_indra.txt"))
     pages = out.with_name(out.stem + "_pages")
     pages.mkdir(parents=True, exist_ok=True)
 
@@ -91,7 +103,7 @@ def main():
         for p in images:
             f.write("===== %s =====\n" % p.name)
             if p.name not in missing:
-                lines = page_lines(pages / (p.stem + ".jsonl"))
+                lines = page_lines(pages / (p.stem + ".jsonl"), a.mixed)
                 f.write("".join((t if a.digits else circled(t)) + "\n" for t in lines))
             f.write("\n")
     print("Written: %s" % out)
