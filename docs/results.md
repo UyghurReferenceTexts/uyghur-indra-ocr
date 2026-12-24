@@ -30,7 +30,7 @@ The reference text was made from the run5 reading: every place where the program
 
 ## What we noticed with uyghur-ocr
 
-We also read the 8 dictionary pages with [uyghur-ocr](https://github.com/WarisWorks/uyghur-ocr), without its spelling step and AI step. It has never seen this dictionary, so its result is best compared with the original Indra, which had not been trained on it either.
+We also read the 8 dictionary pages with [uyghur-ocr](https://ocr.idirak.com), without its spelling step and AI step. It has never seen this dictionary, so its result is best compared with the original Indra, which had not been trained on it either.
 
 - The share of wrong words was almost the same: 5.9% for uyghur-ocr and 5.7% for the original Indra. The original Indra had fewer wrong letters (0.83% and 1.65%).
 - uyghur-ocr read the bold headwords much better: 6 of 107 wrong, against 28 for the original Indra.

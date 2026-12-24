@@ -98,7 +98,7 @@ Listing here is bibliographic acknowledgment only. It implies no endorsement of 
 This project is a friendly exchange of findings. It stands beside the work of others and learns from it.
 
 - [Indra OCR](https://huggingface.co/datalab-to/indra-ocr) by Datalab: the model that run5 started from. The code is on [GitHub](https://github.com/datalab-to/indra).
-- [uyghur-ocr](https://github.com/WarisWorks/uyghur-ocr) by WarisWorks: free Uyghur OCR that runs in the browser, with a word-by-word editor, spelling help and export to Word and PDF. You can try it at [ocr.idirak.com](https://ocr.idirak.com).
+- [uyghur-ocr](https://ocr.idirak.com) by [WarisWorks](https://github.com/WarisWorks): free Uyghur OCR that runs in the browser, with a word-by-word editor, spelling help and export to Word and PDF. You can try it on the site.
 - [UyghurOCR](https://github.com/gheyret/UyghurOCR) and [tessdata_uyghur](https://github.com/gheyret/tessdata_uyghur) by gheyret: a Uyghur model for [Tesseract](https://github.com/tesseract-ocr/tesseract), with the files used to train it. uyghur-ocr builds on it too.
 
 What we noticed while reading the same dictionary pages with different tools is in [docs/results.md](docs/results.md).
